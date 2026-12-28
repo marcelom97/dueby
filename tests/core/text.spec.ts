@@ -47,6 +47,14 @@ async function setup() {
   return { io, ...opening };
 }
 
+test("the list for the agent says to record a check that the person asks for in their own words", async () => {
+  const { agent, person } = await setup();
+  const text = listText(agent, person);
+  assert.match(text, /asks for one of these in their own words/);
+  assert.match(text, /mcp__dueby__done with its id and a short result/);
+  assert.match(text, /don't start one from this list on your own/);
+});
+
 test("the list names each check and since when, without its steps", async () => {
   const { agent, person } = await setup();
   const text = listText(agent, person);

@@ -29,7 +29,8 @@ export function startText(
 /** The list for the agent, without any steps. */
 export function listText(agent: Listed[], person: Listed[]): string {
   return [
-    "dueby: the checks due in this project. This is only the list. dueby sends a check with its steps when the person or its timer starts it; don't start one from this list.",
+    "dueby: the checks due in this project. This is only the list. dueby sends a check with its steps when the person or its timer starts it; don't start one from this list on your own.",
+    "When the person asks for one of these in their own words, do it with its steps from checks.toml. Once it is finished, call the tool mcp__dueby__done with its id and a short result, so that later sessions know it was done.",
     ...block("For the agent", agent),
     ...block("For the person", person),
   ].join("\n");
