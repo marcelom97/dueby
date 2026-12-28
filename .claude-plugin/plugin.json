@@ -1,0 +1,9 @@
+{
+  "name": "dueby",
+  "version": "0.1.0",
+  "description": "Shows the due checks of any project with a checks.toml, offers to start them, and starts timed ones by itself.",
+  "author": { "name": "Marcelo Mollaj" },
+  "license": "MIT",
+  "repository": "https://github.com/marcelom97/dueby",
+  "types": "./types/index.d.ts"
+}

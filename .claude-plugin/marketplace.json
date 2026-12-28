@@ -1,0 +1,14 @@
+{
+  "name": "dueby",
+  "owner": {
+    "name": "Marcelo Mollaj"
+  },
+  "description": "The dueby plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "dueby",
+      "source": "./",
+      "description": "Shows the due checks of any project with a checks.toml, offers to start them, and starts timed ones by itself."
+    }
+  ]
+}
